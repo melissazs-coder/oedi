@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard OEDI - DATEC 2026</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f5f6f8;
+        }
+
+        header {
+            background: #ffffff;
+            padding: 25px 40px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        header h1 {
+            margin: 0;
+            color: #333;
+        }
+
+        header p {
+            color: #777;
+        }
+
+        .container {
+            padding: 30px 40px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        .card h2 {
+            margin: 0;
+            font-size: 32px;
+            color: #333;
+        }
+
+        .card p {
+            margin-bottom: 0;
+            color: #777;
+        }
+
+        .section {
+            margin-top: 30px;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+        }
+
+        @media (max-width: 800px) {
+            .cards {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Dashboard OEDI - DATEC</h1>
+    <p>Seguimiento de talleres de capacitación 2026</p>
+</header>
+
+<div class="container">
+
+    <div class="cards">
+
+        <div class="card">
+            <h2>14</h2>
+            <p>Talleres programados</p>
+        </div>
+
+        <div class="card">
+            <h2>0</h2>
+            <p>Talleres ejecutados</p>
+        </div>
+
+        <div class="card">
+            <h2>0%</h2>
+            <p>Avance</p>
+        </div>
+
+        <div class="card">
+            <h2>0</h2>
+            <p>Participantes</p>
+        </div>
+
+    </div>
+
+    <div class="section">
+        <h2>Seguimiento de talleres</h2>
+        <p>Aquí incorporaremos el mapa del Perú, gráficos, filtros y cronograma.</p>
+    </div>
+
+</div>
+
+</body>
+</html>
